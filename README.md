@@ -4,7 +4,7 @@
 
 ## الملفات
 
-- `azm-extension-vercel-ready.zip`: إضافة عزم إصدار 2.0.1.
+- `azm-committee-submission`: إضافة عزم إصدار 2.0.1.
 - `azm-ai-gateway-vercel-ready.zip`: مصدر بوابة Next.js لمراجعة المشروع أو إعادة نشره. لا يحتوي مفتاح Groq أو رمز الوصول.
 
 ## إعداد مرة واحدة لكل متصفح

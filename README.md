@@ -5,15 +5,15 @@
 ## الملفات
 
 - `azm-committee-submission`: إضافة عزم إصدار 2.0.1.
-- `azm-ai-gateway-vercel-ready.zip`: مصدر بوابة Next.js لمراجعة المشروع أو إعادة نشره. لا يحتوي مفتاح Groq أو رمز الوصول.
+- `azm-ai-gateway-committee`: مصدر بوابة Next.js لمراجعة المشروع أو إعادة نشره. لا يحتوي مفتاح Groq أو رمز الوصول.
 
 ## إعداد مرة واحدة لكل متصفح
 
 1. فك ضغط أرشيف الإضافة.
 2. افتح `chrome://extensions` في Chrome أو متصفح Chromium متوافق.
 3. فعّل Developer mode، ثم اختر Load unpacked.
-4. اختر مجلد `azm-extension` الذي يحتوي `manifest.json` مباشرة.
-5. افتح إضافة عزم، ثم الإعدادات ← الذكاء الاصطناعي ← الإعدادات المتقدمة.
+4. اختر مجلد `azm-extension-session-guard-fix` الذي يحتوي `manifest.json` مباشرة.
+5.  افتح إضافة عزم، ثم الإعدادات ← الذكاء الاصطناعي ← الإعدادات المتقدمة.
 6. عنوان الخادم:
    `https://azm-ai-gateway-updated.vercel.app`
 7. أدخل رمز الوصول الذي يرسله صاحب المشروع للجنة بشكل خاص في خانة رمز الوصول للبوابة.
